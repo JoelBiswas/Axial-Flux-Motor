@@ -30,7 +30,11 @@ The project was built as an exploration of electric motor design, electromagneti
 
 ## Overview of this Repo
 CAD - Contains all CAD files for the motor, as well as a link to the public Onshape document
+
 STLs - Contains the STLs for all 3D printable parts
+
 Print - Contains sliced files for the FlashForge Adventurer 5M
+
 JOURNAL.md - Contains an overview of my process while designing this project
+
 BOM.csv - A bill of materials in CSV format
