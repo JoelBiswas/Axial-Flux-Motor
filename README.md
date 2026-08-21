@@ -1,5 +1,5 @@
 # Axial-Flux-Motor
-This repo contains all of the documentation for a custom Axial Flux Motor that I designed and optimized through simulation. In a traditional induction motor, a circular rotor is surrounded by a concentric stator. This geometry leads to bulky motors, as the stator must, by definition, have a larger diameter than the rotor. An Axial Flux Motor provides the same amount of power but in a much more compact form factor. The motor designed here features one disc-shaped stator sandwiched between two disc-like rotors, all with the same diameter.
+This repo contains all of the documentation for a custom Axial Flux Motor that I designed and optimized through simulation. In a traditional induction motor, a circular rotor is surrounded by a concentric stator. This geometry leads to bulky motors, as the stator must, by definition, have a larger diameter than the rotor. An axial-flux motor provides the same amount of power but in a much more compact form factor. The motor designed here features one disc-shaped stator sandwiched between two disc-like rotors, all with the same diameter.
 
 <img width="956" height="588" alt="afm1" src="https://github.com/user-attachments/assets/d4f33264-9ef4-4cd5-9946-5f5133bea6db" />
 
@@ -30,6 +30,8 @@ The project was built as an exploration of electric motor design, electromagneti
 
 ## Overview of this Repo
 CAD - Contains all CAD files for the motor, as well as a link to the public Onshape document
+
+Simulation - Contains images of mechanical simulations performed on the motor in Fusion 360
 
 STLs - Contains the STLs for all 3D printable parts
 
